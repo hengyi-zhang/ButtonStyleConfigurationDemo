@@ -11,12 +11,14 @@ struct ContentView: View {
     var body: some View {
         
         List {
-            Button(action: {
-                //
-            }, label: {
-                Text("Hello, world")
-            })
+            VStack {            
+                Button(action: {
+                    //
+                }, label: {
+                    Text("Hello, world")
+                })
                 .buttonStyle(CustomButtonStyle())
+            }
         }
     }
 }
